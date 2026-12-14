@@ -32,3 +32,18 @@ The 24 dinners in our rotation.
 | [Veggie Scramble with Turkey Sausage](recipes/veggie-scramble-with-turkey-sausage.md) | 477 | 38.3 g | 15 min |
 | [White Chicken Chili](recipes/white-chicken-chili.md) | 733 | 69 g | 20 min |
 | [Whole Wheat Flatbread Pizzas](recipes/whole-wheat-flatbread-pizzas.md) | 380 | 32.5 g | 15 min |
+
+## More recipes
+
+From the recipe box. Not in the rotation yet.
+
+| Recipe | Time | Notes |
+| --- | --- | --- |
+| [Chicken Chow Mein](recipes/chicken-chow-mein.md) | — | delish.com |
+| [Grilled Grecian Chicken](recipes/grilled-grecian-chicken.md) | 10 min active · 20 min total | 4 servings |
+| [Lo Mein Noodles](recipes/lo-mein-noodles.md) | 15 min | 4 servings · Jet Tila |
+| [Pasta Fagioli Soup](recipes/pasta-fagioli-soup.md) | — | Cooking Light, Oct 2005 |
+| [PF Chang's Chicken Lettuce Wraps](recipes/pf-changs-chicken-lettuce-wraps.md) | 10 min active · 20 min total | 4 servings |
+| [Seared Chicken with Apple, Kale and Potato Hash](recipes/seared-chicken-with-apple-kale-potato-hash.md) | 15 min prep · 35–45 min cook | 2 servings · directions not on card |
+| [Teriyaki Pineapple Chicken Rice Bowl](recipes/teriyaki-pineapple-chicken-rice-bowl.md) | 30–40 min | Home Chef |
+| [Za'atar-Spiced Chicken with Pearl Couscous](recipes/zaatar-spiced-chicken-with-pearl-couscous.md) | 10 min prep · 15–25 min cook | 2 servings · directions not on card |
